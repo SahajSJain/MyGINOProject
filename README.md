@@ -1,8 +1,10 @@
-# Aerodynamic surface pressure with a geometry-informed neural operator
+# MyGINOProject
+
+**Aerodynamic surface pressure with a geometry-informed neural operator**
+
+> **Course project disclosure.** Sahaj Jain developed this work as the final project for *Deep Learning for Physical Systems* at Johns Hopkins University. This repository is the portfolio edition of that submission.
 
 **38–40% lower mean pressure error than my midterm GINO rerun** on two held-out benchmarks. My final model (Experiment 10) reached **7.09% on 111 ShapeNet Cars** and **6.33% on 50 Ahmed bodies**, using 150 training geometries per epoch. The surrogate maps a vehicle surface mesh and inlet speed to pressure at each surface vertex, which can be integrated to estimate aerodynamic force and moment.
-
-*Sahaj Jain · Deep Learning for Physical Systems · Johns Hopkins University*
 
 ![Mean held-out pressure error for the midterm rerun and Experiment 10 on ShapeNet Cars and Ahmed Body](figures/held-out-pressure.png)
 
