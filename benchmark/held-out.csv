@@ -1,0 +1,5 @@
+dataset,run,train_pool,val_n,test_n,train_per_epoch,best_epoch,epochs_run,mean_pressure_rel_l2_pct,p95_pressure_rel_l2_pct,mean_force_rel_l2_pct,mean_moment_rel_l2_pct
+ShapeNet Cars,Midterm GINO rerun,450,50,111,450,95,135,11.476125,,,
+ShapeNet Cars,Experiment 10,450,50,111,150,185,235,7.086277,10.683705,8.970917,5.721381
+Ahmed Body,Midterm GINO rerun,408,50,50,408,125,165,10.592913,,,
+Ahmed Body,Experiment 10,408,50,50,150,115,165,6.329233,8.915681,2.847005,3.738522
